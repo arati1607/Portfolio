@@ -1,146 +1,81 @@
-
-Building privacy-safe LLM & retrieval systems that stay grounded in truth.
-
-AI Engineer specializing in Python, Generative AI, Local LLMs via Ollama, Hybrid Search (dense vectors + BM25), Cross-Encoder re-ranking, automated RAG evaluation with RAGAS & TruLens, and asynchronous FastAPI services.
-
-
-Privacy-Safe Local Hybrid RAG
-Stage 03 / 06
-01
-Ingestion
-Multi-format PDF extraction
-02
-Layout Chunking
-Calibrated boundaries
-03
-Hybrid Search
-Dense vectors + sparse BM25
-04
-Re-ranking
-Precision noise filtering
-05
-Local Inference
-Zero external API exposure
-06
-Evaluation
-Automated quality checks
-03. Hybrid Search
-all-MiniLM-L6-v2 · ChromaDB · BM25
-Pairs dense semantic vector retrieval in ChromaDB with sparse BM25 keyword matching to catch exact policy IDs, acronyms, and domain terminology.
-
-fusion: semantic recall + exact keyword match
-Next stage
-3.7+ Years
-
-Software & AI Engineering Experience
-
-2 Roles
-
-Infosys & Agiliad Technologies
-
-4 Domains
-
-GenAI, LLMs, Python APIs & Tooling
-
-2022
-
-B.Tech. CSE · SPPU Pune
-
-Retrieval-Augmented Generation
-·
-Hybrid Search (Dense + BM25)
-·
-Ollama · Llama 3.2
-·
-ChromaDB Vector Storage
-·
-Cross-Encoder Re-ranking
-·
-RAGAS & TruLens Evaluation
-·
-FastAPI REST APIs
-·
-Pydantic Structured Outputs
-·
-PostgreSQL & Docker
-·
-Retrieval-Augmented Generation
-·
-Hybrid Search (Dense + BM25)
-·
-Ollama · Llama 3.2
-·
-ChromaDB Vector Storage
-·
-Cross-Encoder Re-ranking
-·
-RAGAS & TruLens Evaluation
-·
-FastAPI REST APIs
-·
-Pydantic Structured Outputs
-·
-PostgreSQL & Docker
-·
-01. Professional Summary
-
-Engineering reliable, local-first Generative AI pipelines
-AI Engineer with 3.7+ years of software engineering experience specializing in Python, Generative AI (GenAI), Large Language Models (LLMs), Natural Language Processing (NLP), and Retrieval-Augmented Generation (RAG) pipelines. Experienced in building privacy-safe local LLM applications using Ollama, LangChain, Vector Databases (ChromaDB), and Hugging Face embeddings. Skilled in Hybrid and Semantic Search (dense vectors + BM25), Cross-Encoder re-ranking, chunking hyperparameter tuning, automated RAG evaluation (RAGAS, TruLens), and exposing AI workflows through clean FastAPI REST APIs.
-
-
-
-
-02. Technical Skills
-
-Core stack across Generative AI, evaluation & Python systems
-Filter skills (e.g. BM25, RAGAS)
-All Domains
-GenAI & RAG
-LLMs & Evaluation
-Python & Data
-Testing & Tools
-Showing 28 skills across 4 domains
-
-01. Generative AI (GenAI) & RAG
-8 items
-End-to-end retrieval architectures tuned for high precision, access control, and deterministic structured generation.
-
-Retrieval-Augmented Generation (RAG)
-Hybrid Search
-Dense Vector + Sparse BM25
-Semantic Search
-Cross-Encoder Re-ranking
-Recursive & Layout-Aware Chunking
-Hyperparameter Tuning
-Chunk Size, Overlap, Top-K
-Prompt Engineering
-Zero-Shot, Few-Shot
-Structured Outputs
-Pydantic
-02. Large Language Models (LLMs), NLP & Evaluation
-6 items
-Privacy-safe local model serving, dense representation models, and automated faithfulness evaluation frameworks.
-
-Ollama
-Llama 3.2
-Natural Language Processing (NLP)
-Hugging Face Transformers
-Sentence Embeddings
-all-MiniLM-L6-v2
-RAGAS
-TruLens
-Faithfulness, Context Precision, Answer Relevance
-03. Python, APIs & Data
-9 items
-Production-grade document parsing, asynchronous REST services, relational persistence, and vector storage.
-
-Python
-LangChain
-FastAPI
-Streamlit
-RESTful APIs
-PyPDFLoader
-pdfplumber
-Vector Databases
-ChromaDB
-PostgreSQL
+Arati Jadhavar — AI Engineer Portfolio
+A modern, responsive personal portfolio website built with React, TypeScript, Vite, and Tailwind CSS, showcasing my work as an AI Engineer | Generative AI & LLM Specialist specializing in privacy-safe local RAG pipelines, Hybrid Search, Cross-Encoder re-ranking, automated RAG evaluation, and FastAPI services.
+Features
+Interactive Hybrid RAG Blueprint: A clickable 6-stage architecture diagram in the hero (Ingestion → Layout Chunking → Hybrid Search → Re-ranking → Local Inference → Evaluation) detailing each stage of the pipeline.
+Light / Dark Theme Toggle: Dual-theme editorial design with preference persisted in localStorage and smooth transitions.
+Professional Summary & Contact Directory: Full overview alongside one-click copy-to-clipboard actions for email and phone, plus direct links to LinkedIn and GitHub.
+Searchable Technical Skills Matrix: Interactive domain tabs (All Domains, GenAI & RAG, LLMs & Evaluation, Python & Data, Testing & Tools) paired with live keyword filtering.
+Professional Experience: Structured timeline covering roles at Infosys and Agiliad Technologies with expandable/collapsible deliverable lists.
+AI Engineering Projects & Walkthrough Modals: Custom architectural SVG schematics and interactive step-through modals for:
+Local Hybrid RAG & Automated Evaluation System (including FastAPI /ingest and /ask endpoint overview)
+Structured Document Intelligence & JSON Extraction Pipeline
+Education & Credentials: B.Tech. in Computer Science Engineering (SPPU, 2022), certifications, and the Innovation Excellence Award at Infosys.
+Embedded Resume PDF Viewer: In-page PDF preview modal with direct download support.
+Accessible & Responsive: Smooth framer-motion animations honoring prefers-reduced-motion, keyboard-accessible modals (ESC to close), and mobile navigation drawer.
+Tech Stack
+Framework: React 19 + TypeScript
+Build Tool: Vite 8
+Styling: Tailwind CSS v4 (Bricolage Grotesque, Fraunces, DM Sans, JetBrains Mono)
+Animations: Framer Motion
+Icons: Lucide React
+Project Structure
+Text
+├── public/
+│   └── assets/aistudio/
+│       └── Resume__9__26675635.pdf
+├── src/
+│   ├── components/
+│   │   ├── ExperienceSection.tsx
+│   │   ├── Header.tsx
+│   │   ├── ProjectModal.tsx
+│   │   ├── ProjectSchematic.tsx
+│   │   ├── RagHeroVisual.tsx
+│   │   ├── ResumeModal.tsx
+│   │   └── SkillsSection.tsx
+│   ├── data/
+│   │   └── resumeData.ts        # All portfolio content, links, and resume data
+│   ├── App.tsx
+│   ├── index.css
+│   └── main.tsx
+├── index.html
+├── package.json
+├── tsconfig.json
+└── vite.config.ts
+Getting Started
+Prerequisites
+Node.js (v18 or higher recommended)
+npm
+Run Locally
+Bash
+git clone https://github.com/arati1607/YOUR-REPO-NAME.git
+cd YOUR-REPO-NAME
+npm install
+npm run dev
+Open http://localhost:3000 in your browser.
+Available Scripts
+Command	Description
+npm run dev	Starts the Vite dev server on port 3000
+npm run build	Builds the production bundle into dist/
+npm run preview	Previews the production build locally
+npm run lint	Runs TypeScript type checking (tsc --noEmit)
+Customization
+All text, skills, experience entries, project walkthroughs, education details, certifications, and contact links are centralized in src/data/resumeData.ts.
+To update the downloadable PDF resume:
+Replace the file inside public/assets/aistudio/.
+Update RESUME_PDF_PATH in src/data/resumeData.ts.
+Deployment
+Vercel or Netlify (Recommended)
+Push this repository to GitHub.
+Import the repository on Vercel or Netlify.
+Keep the detected Vite defaults:
+Build Command: npm run build
+Output Directory: dist
+Both hosts serve the app from the root path /, so the embedded resume PDF works automatically with no extra configuration.
+GitHub Pages Note
+If deploying to a GitHub Pages project URL (https://<username>.github.io/<repo-name>/), set base: '/<repo-name>/' in vite.config.ts and update RESUME_PDF_PATH in src/data/resumeData.ts so it includes the repository base path.
+Contact
+Name: Arati Jadhavar
+Location: Pune, Maharashtra, India
+Email: aratijadhavar07@gmail.com
+LinkedIn: linkedin.com/in/aratijadhavar
+GitHub: github.com/arati1607
