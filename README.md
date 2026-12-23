@@ -1,14 +1,8 @@
-Arati Jadhavar
+
 Building privacy-safe LLM & retrieval systems that stay grounded in truth.
 
 AI Engineer specializing in Python, Generative AI, Local LLMs via Ollama, Hybrid Search (dense vectors + BM25), Cross-Encoder re-ranking, automated RAG evaluation with RAGAS & TruLens, and asynchronous FastAPI services.
 
-Explore Projects
-Download Resume
-LinkedIn
-GitHub
-aratijadhavar07@gmail.com
-Architecture Blueprint
 
 Privacy-Safe Local Hybrid RAG
 Stage 03 / 06
@@ -93,19 +87,9 @@ PostgreSQL & Docker
 Engineering reliable, local-first Generative AI pipelines
 AI Engineer with 3.7+ years of software engineering experience specializing in Python, Generative AI (GenAI), Large Language Models (LLMs), Natural Language Processing (NLP), and Retrieval-Augmented Generation (RAG) pipelines. Experienced in building privacy-safe local LLM applications using Ollama, LangChain, Vector Databases (ChromaDB), and Hugging Face embeddings. Skilled in Hybrid and Semantic Search (dense vectors + BM25), Cross-Encoder re-ranking, chunking hyperparameter tuning, automated RAG evaluation (RAGAS, TruLens), and exposing AI workflows through clean FastAPI REST APIs.
 
-Contact & Profiles
-Location
-Pune, Maharashtra, India
-Email
-aratijadhavar07@gmail.com
 
-Phone
-+91 9359211420
 
-LinkedIn
-linkedin.com/in/aratijadhavar
-GitHub
-github.com/arati1607
+
 02. Technical Skills
 
 Core stack across Generative AI, evaluation & Python systems
